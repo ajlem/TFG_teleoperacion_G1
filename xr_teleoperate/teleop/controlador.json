@@ -1,0 +1,22 @@
+{
+  "input_mode": "controller",
+  "use_dex3": true,
+  "arm_type": "G1_29",
+  "velocity_limit": 20.0,
+  "robot_name": "DEMO-defensa-controller",
+  "cmd_port": 9000,
+  "video_port": 55555,
+  "broadcast_port": 9999,
+  "ipc_cmd_port": 5560,
+  "ipc_heartbeat_port": 5561,
+  "frequency": 30.0,
+  "sim": true,
+  "motion": false,
+  "record": false,
+  "task_dir": "./utils/data/",
+  "task_name": "pick_cube",
+  "img_server_ip": "192.168.1.99",
+  "ipc": true,
+  "network_interface": "lo",
+  "headless": false
+}
